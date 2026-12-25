@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W201](previewimage.png)
 
+## History
+
+In December 1982 Mercedes-Benz introduced the 190 and 190 E, its first modern compact saloons. The **W201** carried a new five-link rear suspension. Each rear wheel was located by five separate links, giving the engineers precise control over its movement during cornering, acceleration and braking.
+
+The small saloon soon demonstrated a very different talent. In August 1983 three 190 E 2.3-16s went to the high-speed circuit at Nardò in southern Italy. The fastest covered 50,000 kilometres in 201 hours, 39 minutes and 43 seconds, averaging almost 248 km/h over the entire run.
+
+The sixteen-valve line developed into the 2.5-16 and the two Evolution models. In 1992 Klaus Ludwig won the German Touring Car Championship in the conspicuously winged Evolution II. At the other end of the range, the quiet 190 D and its five-cylinder relatives carried the same compact body into everyday diesel service.
+
 ## Installation
 
 1. [Download 900000201.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W201/raw/refs/heads/main/production/900000201.zip).
