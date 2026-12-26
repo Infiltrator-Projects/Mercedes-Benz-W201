@@ -14,8 +14,8 @@ The sixteen-valve line developed into the 2.5-16 and the two Evolution models. I
 
 ## Installation
 
-1. [Download 900000201.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W201/raw/refs/heads/main/production/900000201.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000201.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W201/raw/refs/heads/main/production/900000201.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000201/workshopconfig.ini`.
 
 ## Vehicles
